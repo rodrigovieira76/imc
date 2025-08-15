@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: black;
+    background: linear-gradient(135deg, #E56F66, #947F94);
+    font-size: 20px;
+    margin-top: 4px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+button {
+    background-color: #86e90d;
+    color: black;
+    border-radius: 5px;
+    padding: 1px;
+    border: 1px;
+    cursor: pointer;
+    box-shadow: 0 1px 1px;
+}
+button:hover {
+    background-color: #947F94;
+}
